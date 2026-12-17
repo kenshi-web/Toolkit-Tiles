@@ -28,6 +28,12 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
             )
         }
+        buildTypes {
+        getByName("release") {
+                signingConfig = signingConfigs.getByName("release")
+            }
+        }
+
     }
 
     compileOptions {
