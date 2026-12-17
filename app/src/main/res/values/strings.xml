@@ -179,7 +179,7 @@
 
     <!--device temperature tile-->
 
-    <string name="temperature_tile">Temperature</string>
+    <string name="temperature_tile">Thermal</string>
     <string name="temperature_tile_format" translatable="false">%.1f°C</string>
 
     <!--media output tile-->
